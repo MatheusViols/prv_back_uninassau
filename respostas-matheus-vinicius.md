@@ -1,0 +1,11 @@
+## RESPOSTAS
+- 1. 'git init' é usado para iniciar projetos locais no git, 'git clone' como o nome indica, clona um repositório remoto já existente para a maquina local. 
+- 2. 'git status' mostra o estado atual dos arquivos de um projeto, quais foram as ultimas mudanças.   
+- 3. 'git add' especifica quais arquivos se quer adicionar a um commit. É possível fazer isso usando 'git add .' que adiciona todos os arquivos modificados ou 'git add nome-do-arquivo' para arquivos especificos.
+- 4. 'git pull' puxa todas as modificações que estão no repositório remoto mas não estão no repositório local, adicionando elas ao local. 'git fetch' apenas puxa essas mudanças do repositório remoto mas não adiciona elas ao local automaticamente, geralmente é utilizado junto ao comando 'git merge' que adiciona essas mudanças ao repositório local.
+- 5. Uma branch é uma ramificação de um projeto. Ela é usada para representar versões de um mesmo projeto. Podem ser versões de desenvolvimento, versões de features especificas e a versão principal usada em produção. 
+- 6. Uma pull request é um pedido de revisão de commits para que eles sejam mergeados em outra branch, em projetos conjuntos outras pessoas revisam o seu código para garantir que o merge é seguro.
+- 7. A branch de origem se trata de onde os commits que estão sendo solicitados para revisão vem, a de destino é para onde esses commits vão ser mergeados. Ao adicionar uma feature à branch de desenvolvimento cria-se um PR com origem feature e destino develop.
+- 8. As duas branchs terão versões diferentes do mesmo arquivo. 
+- 9. O arquivo .gitignore é onde se coloca pastas ou arquivos especificos para serem ignorados pelo git, ou seja, o git não faz tracking desses arquivos, não enxerga quando eles são modificados e possibilita não mandarmos arquivos importantes para o repositório remoto por acidente. 
+- 10. O README.md contém as informações importantes sobre o projeto, pode conter a intenção do projeto, as tecnologias utilizadas, como instalar, como rodar e etc etc. É um arquivo de documentação breve do projeto, mesmo que alguns projetos tenham arquivos de documentação mais especificos. 
